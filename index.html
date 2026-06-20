@@ -1,0 +1,630 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daisy final project Assignment3</title>
+    <link rel="shortcut icon" href="/Images/7.png" type="image/x-icon">
+    <!-- google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+
+   <!-- tailwind and daisy ui link  -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+ <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    
+
+    <!-- font awesome link  -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- custom color   -->
+     <style>
+        .font{
+            font-family: "Manrope", sans-serif;
+        }
+        .bg-color{
+            background-color: #FF4240;
+        }
+        .t-color{
+            color: #FF4240;
+        }
+    </style>
+</head>
+<body class="font">
+
+    <!-- header section  -->
+    <header class="container mx-auto w-[80%] overflow-hidden">
+        <!-- This is nav section  -->
+        <div>
+            <div class="navbar bg-base-100 ">
+  <div class="navbar-start">
+    <div class="dropdown">
+      <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
+      </div>
+      <ul
+        tabindex="-1"
+        class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow bg-color text-white ">
+        <li><a class="">Home</a></li>
+      <li><a>About</a></li>
+      <li><a>Pages</a></li>
+      <li><a>Blog</a></li>
+      <li><a>Contact</a></li>
+      </ul>
+    </div>
+    <a class=" text-2xl font-bold">Hockey<span class="t-color">’</span>s</a>
+  </div>
+  <div class="navbar-center hidden lg:flex">
+    <ul class="menu menu-horizontal px-1">
+      <li><a class="t-color">Home</a></li>
+      <li><a>About</a></li>
+      <li><a>Pages</a></li>
+      <li><a>Blog</a></li>
+      <li><a>Contact</a></li>
+      
+    </ul>
+  </div>
+  <div class="navbar-end">
+    <a class="btn bg-color text-white font-bold">Get Ticket</a>
+  </div>
+</div>
+        </div>
+        <!-- This section for banner  -->
+         <section class="">
+            <div class="main">
+                <div class="carousel w-full">
+                    <!-- slider one  -->
+  <div id="slide1" class="carousel-item relative w-full">
+    <img
+      src="/Images/1.png"
+      class="w-full h-full" />
+    <div class="absolute bottom-56 left-14 ">
+      <a href="#slide4" class="btn btn-circle">❮</a>
+      <a href="#slide2" class="btn btn-circle">❯</a>
+    </div>
+  </div>
+  <!-- slide 2 -->
+  <div id="slide2" class="carousel-item relative w-full">
+    <img
+      src="/Images/2.png"
+      class="w-full" />
+    <div class="absolute bottom-56 left-14 ">
+      <a href="#slide1" class="btn btn-circle">❮</a>
+      <a href="#slide3" class="btn btn-circle">❯</a>
+    </div>
+  </div>
+  <div id="slide3" class="carousel-item relative w-full">
+    <img
+      src="Images/3.png"
+      class="w-full" />
+    <div class="absolute bottom-56 left-14 ">
+      <a href="#slide2" class="btn btn-circle">❮</a>
+      <a href="#slide4" class="btn btn-circle">❯</a>
+    </div>
+  </div>
+  <div id="slide4" class="carousel-item relative w-full">
+    <img
+      src="Images/4.png"
+      class="w-full" />
+    <div class="absolute bottom-56 left-14 ">
+      <a href="#slide3" class="btn btn-circle">❮</a>
+      <a href="#slide1" class="btn btn-circle">❯</a>
+    </div>
+  </div>
+           </div>
+    <div class=" lg:flex lg:justify-end lg:pr-10 lg:-translate-y-56">
+        <div class="bg-black rounded-xl text-white space-y-4 p-7 w-full lg:w-1/2">
+            <h1 class="text-sm lg:text-2xl font-bold ">Meet all the heroes from the field</h1>
+        <p class="text-sm lg:text-xl opacity-70 ">Certain 'stick sports' which share general characteristics with the forms </p>
+        </div>
+    </div>
+            </div>
+      
+
+         </section>
+    </header>
+    <main class="container mx-auto w-[80%] overflow-hidden">
+        <!-- Professional Hockeys Club -->
+        <section class="mb-24">
+              
+           <div class="py-24">
+             <h1 class="text-4xl font-semibold text-center">Professional Hockeys Club</h1>
+              <p class="text-center text-sm lg:text-xl opacity-70 ">Certain 'stick sports' which hare general characteristics with the forms  share general characteristics </p>
+           </div>
+
+              
+
+              <!-- card section  -->
+               <div class="grid gap-6 grid-cols-1 lg:grid-cols-4">
+                <!-- radial 1  -->
+                <div class="text-center py-12 space-y-8">
+                    <div class="radial-progress text-red-400" style="--value:87;" aria-valuenow="87" role="progressbar">87%</div>
+                    <h1 class="text-xl font-semibold">Prayer Facility</h1>
+                    <p class="opacity-60 text-sm">Amet consectetur. Condimentum dignissim adipiscing .</p>
+                </div>
+                <!-- radial 2  -->
+                <div class="text-center py-12 space-y-8">
+                    <div class="radial-progress text-green-400" style="--value:95;" aria-valuenow="95" role="progressbar">95%</div>
+                    <h1 class="text-xl font-semibold">Experienced Coach</h1>
+                    <p class="opacity-60 text-sm">Amet consectetur. Condimentum dignissim adipiscing .</p>
+                </div>
+                <!-- radial 3  -->
+                <div class="text-center py-12 space-y-8">
+                    <div class="radial-progress text-yellow-400" style="--value:90;" aria-valuenow="90" role="progressbar">90%</div>
+                    <h1 class="text-xl font-semibold">Senior Player</h1>
+                    <p class="opacity-60 text-sm">Amet consectetur. Condimentum dignissim adipiscing .</p>
+                </div>
+                <!-- radial 4  -->
+                <div class="text-center py-12 space-y-8">
+                    <div class="radial-progress text-blue-400" style="--value:80;" aria-valuenow="80" role="progressbar">80%</div>
+                    <h1 class="text-xl font-semibold">Training Ground</h1>
+                    <p class="opacity-60 text-sm">Amet consectetur. Condimentum dignissim adipiscing .</p>
+                </div>
+               
+               </div>
+               <hr>
+
+        </section>
+
+        <!-- Program Sections -->
+         
+        <section class="mb-24">
+            <div class="space-y-5">
+             <h1 class="text-4xl font-semibold text-center">Program SectionsClub</h1>
+              <p class="text-center text-sm lg:text-xl opacity-70 mb-18">Certain 'stick sports' which hare general characteristics with the forms  share general characteristics </p>
+           </div>
+
+           <div>
+   <div class="flex gap-8 flex-col lg:flex-row">
+
+                <!-- img 1 -->
+             <div style="background-image: url(/Images/2.png);" class=" flex-1 relative bg-cover h-[50%]  ">
+              <div class=" rounded-2xl absolute inset-0 bg-black/25"></div>
+  <div class="card-body text-white p-7 space-y-7 relative z-20 ">
+    <h2 class="font-bold text-2xl text-white ">Junior Program</h2>
+    <p>Dolor sit amet consectetur. Ut urna diam quis sagittis. Elit elit 
+     enim sagittis turpis in magna. Id et sed euismod natoque amet nunc morbi nulla. Tortor congue sed et in.</p>
+    <div class="card-actions">
+      <button class="btn bg-color border-none font-semibold text-white">Register Now!</button>
+    </div>
+  </div>
+</div>
+                <!-- img  2-->
+             <div style="background-image: url(/Images/3.png);" class="flex-1 relative bg-cover h-[50%]  ">
+              <div class=" rounded-2xl absolute inset-0 bg-black/25"></div>
+  <div class="card-body text-white p-7 space-y-7 relative z-20 ">
+    <h2 class="font-bold text-2xl text-white ">Teenager Program</h2>
+    <p>Dolor sit amet consectetur. Ut urna diam quis sagittis. Elit elit 
+     enim sagittis turpis in magna. Id et sed euismod natoque amet nunc morbi nulla. Tortor congue sed et in.</p>
+    <div class="card-actions">
+      <button class="btn bg-color border-none font-semibold text-white">Register Now!</button>
+    </div>
+  </div>
+</div>
+
+
+   </div>
+
+     
+                <!-- img  3-->
+  <div style="background-image: url(/Images/4.png);" class="mt-10 relative bg-no-repeat bg-center bg-cover md:bg-cover h-[250px] md:h-[400px] w-full rounded-xl">
+              <div class=" rounded-2xl absolute inset-0 bg-black/25"></div>
+      <div class="card-body text-white p-7 lg:translate-y-44 space-y-4 relative z-20 ">
+        <h2 class="font-bold text-2xl text-white ">Teenager Program</h2>
+        <p class="w-full lg:w-[50%]">Dolor sit amet consectetur. Ut urna diam quis sagittis. Elit elit 
+        enim sagittis turpis in magna. Id et sed euismod natoque amet nunc morbi nulla. Tortor congue sed et in.</p>
+        <div class="card-actions">
+          <button class="btn bg-color border-none font-semibold text-white">Register Now!</button>
+        </div>
+  </div>
+</div>
+
+
+        </section>
+        
+
+        <!-- our production section  -->
+        <section>
+          <div class="space-y-5">
+             <h1 class="text-4xl font-semibold text-center">Program SectionsClub</h1>
+              <p class="text-center text-sm lg:text-xl opacity-70 mb-18">Certain 'stick sports' which hare general characteristics with the forms  share general characteristics </p>
+           
+            </div>
+
+           
+            <div class="">
+             
+
+                 
+           <div class=" grid grid-cols-1 lg:grid-cols-2 items-center gap-5 shadow-sm">
+
+            <!-- card 1 -->
+             <div class=" lg:flex items-center justify-center border border-gray-200 rounded-lg  px-5">
+              <div class="flex items-center justify-center">
+              <img src="/Images/5.png" alt="">
+            </div>
+            <div class="card-body ">
+              <div class="flex gap-4 ">
+                       
+                    <div class="flex items-center gap-5">
+                     <img src="/Images/Vector (1).png" alt="">
+                      <h1>5.0</h1>
+                    </div>
+                  
+                
+                 <div class="flex items-center gap-5">
+                    <img src="/Images/Frame.png" alt="" ><span>20</span>
+                 </div>
+                <div class="flex items-center gap-5">
+                  <img src="/Images/Vector.png" alt="" ><span>200</span>
+                </div>
+              </div>
+              <h1 class="text-xl font-semibold">World Cup Flags Football</h1>
+              <p class="opacity-50">Dolor sit amet consectetur. Ut urna diam quis sagittis. </p>
+              <div class="flex gap-6">
+                <div class="">
+                  <p class="text-red-500 font-bold ">Price-$22.00</p>
+                </div>
+                <div class="flex items-center gap-3">
+                  <img class="w-[15%] h-[60%]" src="/Images/Frame (1).png" alt="">
+                  <p>Delivery Fee : Free</p>
+                </div>
+              </div>
+            </div>
+             </div>
+
+            <!-- card 2 -->
+             <div class=" lg:flex items-center justify-center border border-gray-200 rounded-lg  px-5">
+              <div class="flex items-center justify-center">
+              <img src="/Images/6.png" alt="">
+            </div>
+            <div class="card-body ">
+              <div class="flex gap-4 ">
+                       
+                    <div class="flex items-center gap-5">
+                     <img src="/Images/Vector (1).png" alt="">
+                      <h1>5.0</h1>
+                    </div>
+                  
+                
+                 <div class="flex items-center gap-5">
+                    <img src="/Images/Frame.png" alt="" ><span>20</span>
+                 </div>
+                <div class="flex items-center gap-5">
+                  <img src="/Images/Vector.png" alt="" ><span>200</span>
+                </div>
+              </div>
+              <h1 class="text-xl font-semibold">World Cup Flags Football</h1>
+              <p class="opacity-50">Dolor sit amet consectetur. Ut urna diam quis sagittis. </p>
+              <div class="flex gap-6">
+                <div>
+                  <p class="text-red-500 font-bold ">Price - $22.00</p>
+                </div>
+                <div class="flex items-center gap-3">
+                  <img class="w-[15%] h-[60%]" src="/Images/Frame (1).png" alt="">
+                  <p>Delivery Fee : Free</p>
+                </div>
+              </div>
+            </div>
+             </div>
+            <!-- card 3 -->
+             <div class=" lg:flex items-center justify-center border border-gray-200 rounded-lg  px-5">
+              <div class="flex items-center justify-center">
+              <img src="/Images/7.png" alt="">
+            </div>
+            <div class="card-body ">
+              <div class="flex gap-4 ">
+                       
+                    <div class="flex items-center gap-5">
+                     <img src="/Images/Vector (1).png" alt="">
+                      <h1>5.0</h1>
+                    </div>
+                  
+                
+                 <div class="flex items-center gap-5">
+                    <img src="/Images/Frame.png" alt="" ><span>20</span>
+                 </div>
+                <div class="flex items-center gap-5">
+                  <img src="/Images/Vector.png" alt="" ><span>200</span>
+                </div>
+              </div>
+              <h1 class="text-xl font-semibold">World Cup Flags Football</h1>
+              <p class="opacity-50">Dolor sit amet consectetur. Ut urna diam quis sagittis. </p>
+              <div class="flex gap-6">
+                <div>
+                  <p class="text-red-500 font-bold ">Price - $22.00</p>
+                </div>
+                <div class="flex items-center gap-3">
+                  <img class="w-[15%] h-[60%]" src="/Images/Frame (1).png" alt="">
+                  <p>Delivery Fee : Free</p>
+                </div>
+              </div>
+            </div>
+             </div>
+            <!-- card 4 -->
+             <div class=" lg:flex items-center justify-center border border-gray-200 rounded-lg  px-5">
+              <div class="flex items-center justify-center">
+              <img src="/Images/8.png" alt="">
+            </div>
+            <div class="card-body ">
+              <div class="flex gap-4 ">
+                       
+                    <div class="flex items-center gap-5">
+                     <img src="/Images/Vector (1).png" alt="">
+                      <h1>5.0</h1>
+                    </div>
+                  
+                
+                 <div class="flex items-center gap-5">
+                    <img src="/Images/Frame.png" alt="" ><span>20</span>
+                 </div>
+                <div class="flex items-center gap-5">
+                  <img src="/Images/Vector.png" alt="" ><span>200</span>
+                </div>
+              </div>
+              <h1 class="text-xl font-semibold">World Cup Flags Football</h1>
+              <p class="opacity-50">Dolor sit amet consectetur. Ut urna diam quis sagittis. </p>
+              <div class="flex gap-6">
+                <div>
+                  <p class="text-red-500 font-bold ">Price - $22.00</p>
+                </div>
+                <div class="flex items-center gap-3">
+                  <img class="w-[15%] h-[60%]" src="/Images/Frame (1).png" alt="">
+                  <p>Delivery Fee : Free</p>
+                </div>
+              </div>
+            </div>
+             </div>
+            <!-- card 5 -->
+             <div class=" lg:flex items-center justify-center border border-gray-200 rounded-lg  px-5">
+              <div class="flex items-center justify-center">
+              <img src="/Images/9.png" alt="">
+            </div>
+            <div class="card-body ">
+              <div class="flex gap-4 ">
+                       
+                    <div class="flex items-center gap-5">
+                     <img src="/Images/Vector (1).png" alt="">
+                      <h1>5.0</h1>
+                    </div>
+                  
+                
+                 <div class="flex items-center gap-5">
+                    <img src="/Images/Frame.png" alt="" ><span>20</span>
+                 </div>
+                <div class="flex items-center gap-5">
+                  <img src="/Images/Vector.png" alt="" ><span>200</span>
+                </div>
+              </div>
+              <h1 class="text-xl font-semibold">World Cup Flags Football</h1>
+              <p class="opacity-50">Dolor sit amet consectetur. Ut urna diam quis sagittis. </p>
+              <div class="flex gap-6">
+                <div>
+                  <p class="text-red-500 font-bold ">Price - $22.00</p>
+                </div>
+                <div class="flex items-center gap-3">
+                  <img class="w-[15%] h-[60%]" src="/Images/Frame (1).png" alt="">
+                  <p>Delivery Fee : Free</p>
+                </div>
+              </div>
+            </div>
+             </div>
+            <!-- card 6 -->
+             <div class=" lg:flex items-center justify-center border border-gray-200 rounded-lg  px-5">
+              <div class="flex items-center justify-center">
+              <img src="/Images/10.png" alt="">
+            </div>
+            <div class="card-body ">
+              <div class="flex gap-4 ">
+                       
+                    <div class="flex items-center gap-5">
+                     <img src="/Images/Vector (1).png" alt="">
+                      <h1>5.0</h1>
+                    </div>
+                  
+                
+                 <div class="flex items-center gap-5">
+                    <img src="/Images/Frame.png" alt="" ><span>20</span>
+                 </div>
+                <div class="flex items-center gap-5">
+                  <img src="/Images/Vector.png" alt="" ><span>200</span>
+                </div>
+              </div>
+              <h1 class="text-xl font-semibold">World Cup Flags Football</h1>
+              <p class="opacity-50">Dolor sit amet consectetur. Ut urna diam quis sagittis. </p>
+              <div class="flex gap-6">
+                <div>
+                  <p class="text-red-500 font-bold ">Price - $22.00</p>
+                </div>
+                <div class="flex items-center gap-3">
+                  <img class="w-[15%] h-[60%]" src="/Images/Frame (1).png" alt="">
+                  <p>Delivery Fee : Free</p>
+                </div>
+              </div>
+            </div>
+             </div>
+
+          
+
+
+            </div>
+            </div>
+            
+
+        </section>
+
+        <!-- Clients Question section  -->
+         
+         <section class="my-24">
+           <h1 class="text-4xl font-semibold text-center mb-5">Clients Question</h1>
+              <p class="text-center text-sm lg:text-xl opacity-70 mb-18">Certain 'stick sports' which hare general characteristics with the forms  share general characteristics </p>
+
+              <div class="flex flex-col lg:flex-row gap-6 border border-gray-200 p-5 rounded-xl">
+                <div class="flex-1">
+                  <img src="/Images/11.png" alt="">
+                </div>
+          <div class="flex-1 space-y-8">
+             <div class="collapse collapse-plus bg-base-100 border border-base-300">
+              <input type="radio" name="my-accordion-3" checked="checked" />
+              <div class="collapse-title font-semibold">How do I create an account?</div>
+              <div class="collapse-content text-sm">Click the "Sign Up" button in the top right corner and follow the registration process.</div>
+            </div>
+             <div class="collapse collapse-plus bg-base-100 border border-base-300">
+              <input type="radio" name="my-accordion-3" checked="checked" />
+              <div class="collapse-title font-semibold">How do I create an account?</div>
+              <div class="collapse-content text-sm">Click the "Sign Up" button in the top right corner and follow the registration process.</div>
+            </div>
+             <div class="collapse collapse-plus bg-base-100 border border-base-300">
+              <input type="radio" name="my-accordion-3" checked="checked" />
+              <div class="collapse-title font-semibold">How do I create an account?</div>
+              <div class="collapse-content text-sm">Click the "Sign Up" button in the top right corner and follow the registration process.</div>
+            </div>
+            <div class="collapse collapse-plus bg-base-100 border border-base-300">
+              <input type="radio" name="my-accordion-3" />
+              <div class="collapse-title font-semibold">I forgot my password. What should I do?</div>
+              <div class="collapse-content text-sm">Click on "Forgot Password" on the login page and follow the instructions sent to your email.</div>
+            </div>
+            <div class="collapse collapse-plus bg-base-100 border border-base-300">
+              <input type="radio" name="my-accordion-3" />
+              <div class="collapse-title font-semibold">How do I update my profile information?</div>
+              <div class="collapse-content text-sm">Go to "My Account" settings and select "Edit Profile" to make changes.</div>
+            </div>
+                            </div>
+              </div>
+
+
+         </section>
+         
+         <!-- Get In Touch section -->
+          <section class="my-24">
+            <h1 class="text-4xl font-semibold text-center mb-5">Get In Touch</h1>
+              <p class="text-center text-sm lg:text-xl opacity-70 mb-18">Certain 'stick sports' which hare general characteristics with the forms  share general characteristics </p>
+
+            <div class="flex flex-col lg:flex-row gap-7">
+              <div class=" flex-1 border border-gray-200 rounded-xl ">
+                <div class="bg-[#F8FDF0] p-5 py-5 mb-5 mx-5 rounded-xl mt-5">
+                  <img src="/Images/Group 1171275317.png" alt="">
+                  <p class="opacity-55">Phone Number</p>
+                  <h5>(+62) 123-321-543</h5>
+                </div>
+                <div class="bg-[#FFFCEF] p-5 py-5 mb-5 mx-5 rounded-xl">
+                  <img src="/Images/Group 1171275318.png" alt="">
+                  <p class="opacity-55">email</p>
+                  <h5>hockeys@support.com</h5>
+                </div>
+                <div class="bg-[#EFF5FE] p-5 py-5 mb-5 mx-5 rounded-xl">
+                  <img src="/Images/Group 1171275321.png" alt="">
+                  <p class="opacity-55">location</p>
+                  <h5>152/1 Mohakhali Wireless Gate</h5>
+                </div>
+              </div>
+              <div class="flex-1 space-y-6">
+                         <div class="flex flex-col lg:flex-row  gap-6 ">
+                            <div>
+                                   <fieldset class="fieldset">
+                    <legend class="fieldset-legend font-bold text-sm"> Your Name?</legend>
+                    <input type="text" class="input border-none outline-none bg-gray-100" placeholder="Enter Your full  Name" />
+                    
+                  </fieldset>
+                           </div>
+                            <div>
+                                   <fieldset class="fieldset">
+                    <legend class="fieldset-legend font-bold text-sm"> Your email</legend>
+                    <input type="text" class="input border-none outline-none bg-gray-100" placeholder="Enter Your email" />
+                    
+                  </fieldset>
+                           </div>
+                     
+                         </div>
+                         <div class="flex flex-col lg:flex-row  gap-6 ">
+                          <div>
+                                          <fieldset class="fieldset">
+                            <legend class="fieldset-legend font-bold text-sm"> Your Subject</legend>
+                            <input type="text" class="input border-none outline-none bg-gray-100" placeholder="Enter Your Subject" />
+                            
+                          </fieldset>
+                           </div>
+                          <div>
+                                          <fieldset class="fieldset">
+                            <legend class="fieldset-legend font-bold text-sm"> Your phone Number</legend>
+                            <input type="text" class="input border-none outline-none bg-gray-100" placeholder="Enter Your phone Number" />
+                            
+                          </fieldset>
+                           </div>
+                         </div>
+                        <div class="w-full">
+                          <legend>Your Message</legend>
+                          <textarea class="textarea textarea-bordered w-full h-24 bg-gray-200" placeholder="Message"></textarea>
+
+                          <div class="btn bg-red-400 text-white font-semibold w-full my-3">Send Message</div>
+                              </div>
+              </div>
+            </div>
+
+          </section>
+
+          <!-- Social Media section -->
+           <section class="my-24 bg-gray-100 rounded-xl  p-10">
+            <h1 class="text-center text-xl font-medium mb-5">
+              Social Media
+            </h1>
+           <div class="flex gap-5 items-center justify-center text-xl">
+             <i class="fa-brands fa-facebook">
+
+            </i><i class="fa-brands fa-github">
+
+            </i><i class="fa-brands fa-twitter">
+
+            </i><i class="fa-brands fa-instagram">
+              
+            </i>
+           </div>
+           </section>
+
+        
+
+    </main>
+  <footer class="footer sm:footer-horizontal text-white bg-black  text-base-content p-10">
+  <aside>
+    <h1 class="font-bold text-xl">Get In Touch</h1>
+    <p class="opacity-50">
+      ACME Industries Ltd.
+      Providing reliable tech since 1992
+    </p>
+    <div>
+      <div class="flex items-center gap-5">
+        <img src="/Images/Vector (2).png" alt="">
+        <p class="opacity-50">(+62) 123-321-543</p>
+      </div>
+      <div class="flex items-center gap-5 mt-4">
+        <img src="/Images/Vector (3).png" alt="">
+        <p class="opacity-50">hockeys@support.com</p>
+      </div>
+    </div>
+  </aside>
+
+  <nav>
+    <h6 class="text-xl font-bold ">Company</h6>
+    <a class="link link-hover opacity-50">About us</a>
+    <a class="link link-hover opacity-50">Contact</a>
+    <a class="link link-hover opacity-50">Jobs</a>
+    <a class="link link-hover opacity-50">Press kit</a>
+  </nav>
+    <nav>
+    <h6 class="text-xl font-bold ">support</h6>
+    <a class="link link-hover opacity-50">Terms of use</a>
+    <a class="link link-hover opacity-50">Privacy policy</a>
+    <a class="link link-hover opacity-50">Cookie policy</a>
+  </nav>
+    <nav>
+    <h6 class="text-xl font-bold ">Services</h6>
+    <a class="link link-hover opacity-50">Branding</a>
+    <a class="link link-hover opacity-50">Design</a>
+    <a class="link link-hover opacity-50">Marketing</a>
+    <a class="link link-hover opacity-50">Advertisement</a>
+  </nav>
+
+</footer>
+    
+</body>
+</html>
